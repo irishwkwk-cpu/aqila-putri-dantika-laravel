@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    /* TYPOGRAPHY */
+    --font-sans: 'Roobert PRO', 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    
+    /* COLORS */
+    --color-brand-yellow: #ffcc00;
+    --color-brand-yellow-deep: #e6b800;
+    --color-yellow-light: #fff9e6;
+    --color-yellow-dark: #665200;
+    
+    --color-brand-blue: #005ce6;
+    --color-blue-pressed: #0047b3;
+    
+    --color-brand-coral: #ff7a59;
+    --color-coral-light: #ffe5df;
+    --color-coral-dark: #cc3914;
+    
+    --color-brand-rose: #ff99bb;
+    --color-rose-light: #ffebf0;
+    
+    --color-brand-teal: #00b3b3;
+    --color-teal-light: #e6ffff;
+    --color-moss-dark: #004d4d;
+    
+    --color-primary: #050038;
+    --color-on-primary: #ffffff;
+    
+    --color-canvas: #ffffff;
+    --color-surface: #f4f4f5;
+    --color-surface-soft: #fafafa;
+    
+    --color-hairline: #e4e4e7;
+    --color-hairline-soft: #f4f4f5;
+    --color-hairline-strong: #d4d4d8;
+    
+    --color-ink-deep: #050038;
+    --color-ink: #18181b;
+    --color-charcoal: #27272a;
+    --color-slate: #52525b;
+    --color-steel: #71717a;
+    
+    --color-footer-bg: #050038;
+    
+    /* RADII */
+    --radius-xs: 4px;
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-xxl: 20px;
+    --radius-xxxl: 28px;
+    --radius-feature: 32px;
+    --radius-full: 9999px;
+}
